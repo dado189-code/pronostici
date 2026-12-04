@@ -36167,8 +36167,8 @@
   "clvSummary": {
     "tracked": 312,
     "closed": 16,
-    "pending": 4,
-    "missing": 292,
+    "pending": 0,
+    "missing": 296,
     "mean": 0.02525645428675463,
     "definition": "Entry / ultima quota osservata dello stesso bookmaker nei 20 minuti prima del via − 1. Media per segnalazione, non prova di profitto."
   },
