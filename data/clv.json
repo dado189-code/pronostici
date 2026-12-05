@@ -6270,7 +6270,7 @@
     "entryOdds": 9.5,
     "modelProbability": 0.11032735196048311,
     "modelVersion": "dc-xg-180-audited-1",
-    "status": "pending",
+    "status": "missing",
     "closingOdds": null,
     "closingAt": null,
     "clv": null
@@ -6290,7 +6290,7 @@
     "entryOdds": 3.3,
     "modelProbability": 0.35850986482743524,
     "modelVersion": "dc-xg-180-audited-1",
-    "status": "pending",
+    "status": "missing",
     "closingOdds": null,
     "closingAt": null,
     "clv": null
@@ -6310,7 +6310,7 @@
     "entryOdds": 1.95,
     "modelProbability": 0.626934890735007,
     "modelVersion": "dc-xg-180-audited-1",
-    "status": "pending",
+    "status": "missing",
     "closingOdds": null,
     "closingAt": null,
     "clv": null
@@ -6330,7 +6330,7 @@
     "entryOdds": 15,
     "modelProbability": 0.07167784339453626,
     "modelVersion": "dc-xg-180-audited-1",
-    "status": "pending",
+    "status": "missing",
     "closingOdds": null,
     "closingAt": null,
     "clv": null
@@ -6350,7 +6350,7 @@
     "entryOdds": 2.11,
     "modelProbability": 0.501890949289552,
     "modelVersion": "dc-xg-180-audited-1",
-    "status": "pending",
+    "status": "missing",
     "closingOdds": null,
     "closingAt": null,
     "clv": null
@@ -6370,7 +6370,7 @@
     "entryOdds": 3.65,
     "modelProbability": 0.29858679683372646,
     "modelVersion": "dc-xg-180-audited-1",
-    "status": "pending",
+    "status": "missing",
     "closingOdds": null,
     "closingAt": null,
     "clv": null
