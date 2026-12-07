@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "dataPipelineVersion": 1,
-  "generation": "eeaa4b76-bf87-489a-b14d-86944d9e6f87",
-  "generatedAt": "2026-12-06T17:06:48.399Z",
-  "day": "2026-12-06",
+  "generation": "9baf7e0e-c087-4500-a74e-b6ee61a0448d",
+  "generatedAt": "2026-12-07T21:52:17.141Z",
+  "day": "2026-12-07",
   "zone": "Europe/Rome",
   "version": "dc-xg-180-audited-1",
   "policy": {
@@ -39,1184 +39,12 @@
     ],
     "consensusBooks": 3
   },
-  "picks": [
-    {
-      "id": "c392b1fa1b32963c5daf3a415a0dfc2a:1",
-      "eventId": "c392b1fa1b32963c5daf3a415a0dfc2a",
-      "sport": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Parma",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "outcome": "1",
-      "model": 0.6949406594721524,
-      "market": {
-        "p": 0.7467556423265856,
-        "n": 6,
-        "odds": 1.29,
-        "book": "MyBookie.ag",
-        "age": 0.022333055555555554,
-        "dispersion": 0.036482270977611475,
-        "prices": [
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 1.29
-          },
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 1.18
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 1.24
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 1.23
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 1.23
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 1.28
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 1.4389717832304671,
-        "edge": -0.0518149828544332,
-        "ev": -0.10352654928092331,
-        "gap": 0.0518149828544332,
-        "quality": 88.83691255401234,
-        "confidence": 76.76692313173542,
-        "category": "NO BET",
-        "rank": 0.6119618917548464,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 85,
-        "seasonN": 9,
-        "historyAgeDays": 38.98389350694445
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T19:45:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.216389840239336,
-        "awayXG": 0.8094454856576799,
-        "rho": 0.010000000000000099
-      },
-      "movement": null,
-      "why": "Modello 69.5%, mercato no-vig 74.7%. Quota equa 1.44, disponibile 1.29 (MyBookie.ag). Scarto 5.2 punti percentuali: disaccordo moderato."
-    },
-    {
-      "id": "c392b1fa1b32963c5daf3a415a0dfc2a:X",
-      "eventId": "c392b1fa1b32963c5daf3a415a0dfc2a",
-      "sport": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Parma",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "outcome": "X",
-      "model": 0.1815825228019159,
-      "market": {
-        "p": 0.16064246890884906,
-        "n": 6,
-        "odds": 6,
-        "book": "Betclic (FR)",
-        "age": 0.022333055555555554,
-        "dispersion": 0.01743350388842113,
-        "prices": [
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 5.6
-          },
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 6
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 5.5
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 6
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 5.81
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 5.75
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 5.507137936897576,
-        "edge": 0.02094005389306683,
-        "ev": 0.08949513681149535,
-        "gap": 0.02094005389306683,
-        "quality": 88.83691255401234,
-        "confidence": 87.57314826821366,
-        "category": "VALORE",
-        "rank": 0.7500850416804938,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 85,
-        "seasonN": 9,
-        "historyAgeDays": 38.98389350694445
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T19:45:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.216389840239336,
-        "awayXG": 0.8094454856576799,
-        "rho": 0.010000000000000099
-      },
-      "movement": null,
-      "why": "Modello 18.2%, mercato no-vig 16.1%. Quota equa 5.51, disponibile 6.00 (Betclic (FR)). Scarto 2.1 punti percentuali: accordo alto."
-    },
-    {
-      "id": "c392b1fa1b32963c5daf3a415a0dfc2a:2",
-      "eventId": "c392b1fa1b32963c5daf3a415a0dfc2a",
-      "sport": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "AC Milan",
-      "away": "Parma",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "outcome": "2",
-      "model": 0.1234768177259312,
-      "market": {
-        "p": 0.09260188876456521,
-        "n": 6,
-        "odds": 11,
-        "book": "Unibet (FR)",
-        "age": 0.022333055555555554,
-        "dispersion": 0.01904876708919022,
-        "prices": [
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 9.3
-          },
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 11
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 10
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 10
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 9.93
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 10
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 8.098686202130647,
-        "edge": 0.030874928961365997,
-        "ev": 0.3582449949852433,
-        "gap": 0.030874928961365997,
-        "quality": 88.83691255401234,
-        "confidence": 84.09594199430894,
-        "category": "VALORE",
-        "rank": 0.8949424766364273,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 85,
-        "seasonN": 9,
-        "historyAgeDays": 38.98389350694445
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T19:45:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.216389840239336,
-        "awayXG": 0.8094454856576799,
-        "rho": 0.010000000000000099
-      },
-      "movement": null,
-      "why": "Modello 12.3%, mercato no-vig 9.3%. Quota equa 8.10, disponibile 11.00 (Unibet (FR)). Scarto 3.1 punti percentuali: disaccordo moderato."
-    },
-    {
-      "id": "93deed2cc6f80d75270abbb13437c51c:1",
-      "eventId": "93deed2cc6f80d75270abbb13437c51c",
-      "sport": "soccer_spain_la_liga",
-      "league": "Liga",
-      "home": "Getafe",
-      "away": "Valencia",
-      "kickoff": "2026-12-06T17:30:00.000Z",
-      "outcome": "1",
-      "model": 0.329456937574729,
-      "market": {
-        "p": 0.34902613928554216,
-        "n": 5,
-        "odds": 2.75,
-        "book": "Tipico",
-        "age": 0.03872194444444445,
-        "dispersion": 0.010684560400025689,
-        "prices": [
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 2.7
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 2.75
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 2.72
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 2.62
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 2.7
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 3.0352980494550224,
-        "edge": -0.019569201710813167,
-        "ev": -0.09399342166949531,
-        "gap": 0.019569201710813167,
-        "quality": 90.4387644058642,
-        "confidence": 88.71915023570614,
-        "category": "NO BET",
-        "rank": 0.6705524692782703,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 162,
-        "seasonN": 10,
-        "historyAgeDays": 43.02556017361111
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T20:00:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 0.9792704358910229,
-        "awayXG": 1.0404187869441506,
-        "rho": -0.009999999999999901
-      },
-      "movement": null,
-      "why": "Modello 32.9%, mercato no-vig 34.9%. Quota equa 3.04, disponibile 2.75 (Tipico). Scarto 2.0 punti percentuali: accordo alto."
-    },
-    {
-      "id": "93deed2cc6f80d75270abbb13437c51c:X",
-      "eventId": "93deed2cc6f80d75270abbb13437c51c",
-      "sport": "soccer_spain_la_liga",
-      "league": "Liga",
-      "home": "Getafe",
-      "away": "Valencia",
-      "kickoff": "2026-12-06T17:30:00.000Z",
-      "outcome": "X",
-      "model": 0.3091926880903706,
-      "market": {
-        "p": 0.32880927972996676,
-        "n": 5,
-        "odds": 2.95,
-        "book": "Tipico",
-        "age": 0.03872194444444445,
-        "dispersion": 0.01285012215678566,
-        "prices": [
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 2.85
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 2.95
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 2.85
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 2.82
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 2.85
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 3.2342291345121357,
-        "edge": -0.01961659163959617,
-        "ev": -0.0878815701334067,
-        "gap": 0.01961659163959617,
-        "quality": 90.4387644058642,
-        "confidence": 88.70256376063207,
-        "category": "NO BET",
-        "rank": 0.6704778301404369,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 162,
-        "seasonN": 10,
-        "historyAgeDays": 43.02556017361111
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T20:00:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 0.9792704358910229,
-        "awayXG": 1.0404187869441506,
-        "rho": -0.009999999999999901
-      },
-      "movement": null,
-      "why": "Modello 30.9%, mercato no-vig 32.9%. Quota equa 3.23, disponibile 2.95 (Tipico). Scarto 2.0 punti percentuali: accordo alto."
-    },
-    {
-      "id": "93deed2cc6f80d75270abbb13437c51c:2",
-      "eventId": "93deed2cc6f80d75270abbb13437c51c",
-      "sport": "soccer_spain_la_liga",
-      "league": "Liga",
-      "home": "Getafe",
-      "away": "Valencia",
-      "kickoff": "2026-12-06T17:30:00.000Z",
-      "outcome": "2",
-      "model": 0.3613503743349006,
-      "market": {
-        "p": 0.32216458098449097,
-        "n": 5,
-        "odds": 3,
-        "book": "Everygame",
-        "age": 0.03872194444444445,
-        "dispersion": 0.02092147316073273,
-        "prices": [
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 2.95
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 2.8
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 2.95
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 2.92
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 3
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 2.7673971608320436,
-        "edge": 0.039185793350409615,
-        "ev": 0.08405112300470163,
-        "gap": 0.039185793350409615,
-        "quality": 90.4387644058642,
-        "confidence": 81.85334316184738,
-        "category": "VALORE",
-        "rank": 0.7237074604506074,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 162,
-        "seasonN": 10,
-        "historyAgeDays": 43.02556017361111
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T20:00:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 0.9792704358910229,
-        "awayXG": 1.0404187869441506,
-        "rho": -0.009999999999999901
-      },
-      "movement": null,
-      "why": "Modello 36.1%, mercato no-vig 32.2%. Quota equa 2.77, disponibile 3.00 (Everygame). Scarto 3.9 punti percentuali: disaccordo moderato."
-    },
-    {
-      "id": "24d5861f7f820bd4e070deaaa063fac9:1",
-      "eventId": "24d5861f7f820bd4e070deaaa063fac9",
-      "sport": "soccer_spain_la_liga",
-      "league": "Liga",
-      "home": "Atlético Madrid",
-      "away": "Real Betis",
-      "kickoff": "2026-12-06T20:00:00.000Z",
-      "outcome": "1",
-      "model": 0.5543238562913435,
-      "market": {
-        "p": 0.6282344273942944,
-        "n": 5,
-        "odds": 1.53,
-        "book": "Everygame",
-        "age": 0.03872194444444445,
-        "dispersion": 0.020644510227067037,
-        "prices": [
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 1.52
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 1.47
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 1.48
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 1.5
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 1.53
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 1.803999572903852,
-        "edge": -0.07391057110295085,
-        "ev": -0.15188449987424446,
-        "gap": 0.07391057110295085,
-        "quality": 91.96191255401234,
-        "confidence": 70.3850876151246,
-        "category": "NO BET",
-        "rank": 0.5926186319300977,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 163,
-        "seasonN": 11,
-        "historyAgeDays": 36.17139350694445
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T20:00:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.068970582846914,
-        "awayXG": 1.2826614995176957,
-        "rho": -0.009999999999999901
-      },
-      "movement": null,
-      "why": "Modello 55.4%, mercato no-vig 62.8%. Quota equa 1.80, disponibile 1.53 (Everygame). Scarto 7.4 punti percentuali: disaccordo moderato."
-    },
-    {
-      "id": "24d5861f7f820bd4e070deaaa063fac9:X",
-      "eventId": "24d5861f7f820bd4e070deaaa063fac9",
-      "sport": "soccer_spain_la_liga",
-      "league": "Liga",
-      "home": "Atlético Madrid",
-      "away": "Real Betis",
-      "kickoff": "2026-12-06T20:00:00.000Z",
-      "outcome": "X",
-      "model": 0.21305951645581464,
-      "market": {
-        "p": 0.21297302032184734,
-        "n": 5,
-        "odds": 4.6,
-        "book": "Tipico",
-        "age": 0.03872194444444445,
-        "dispersion": 0.014407824205588005,
-        "prices": [
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 4.4
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 4.6
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 4.4
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 4.4
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 4.33
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 4.693524216306879,
-        "edge": 0.00008649613396730094,
-        "ev": -0.01992622430325275,
-        "gap": 0.00008649613396730094,
-        "quality": 91.96191255401234,
-        "confidence": 96.22351385426886,
-        "category": "NO BET",
-        "rank": 0.7088915500062469,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 163,
-        "seasonN": 11,
-        "historyAgeDays": 36.17139350694445
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T20:00:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.068970582846914,
-        "awayXG": 1.2826614995176957,
-        "rho": -0.009999999999999901
-      },
-      "movement": null,
-      "why": "Modello 21.3%, mercato no-vig 21.3%. Quota equa 4.69, disponibile 4.60 (Tipico). Scarto 0.0 punti percentuali: accordo alto."
-    },
-    {
-      "id": "24d5861f7f820bd4e070deaaa063fac9:2",
-      "eventId": "24d5861f7f820bd4e070deaaa063fac9",
-      "sport": "soccer_spain_la_liga",
-      "league": "Liga",
-      "home": "Atlético Madrid",
-      "away": "Real Betis",
-      "kickoff": "2026-12-06T20:00:00.000Z",
-      "outcome": "2",
-      "model": 0.23261662725284193,
-      "market": {
-        "p": 0.15879255228385836,
-        "n": 5,
-        "odds": 6.2,
-        "book": "Tipico",
-        "age": 0.03872194444444445,
-        "dispersion": 0.012800542855404107,
-        "prices": [
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 5.8
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 6.2
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 5.6
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 6.1
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 6
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 4.29891883400516,
-        "edge": 0.07382407496898358,
-        "ev": 0.44222308896761997,
-        "gap": 0.07382407496898358,
-        "quality": 91.96191255401234,
-        "confidence": 70.41536126201315,
-        "category": "VALORE FORTE",
-        "rank": 0.8427548633410962,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 163,
-        "seasonN": 11,
-        "historyAgeDays": 36.17139350694445
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T20:00:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.068970582846914,
-        "awayXG": 1.2826614995176957,
-        "rho": -0.009999999999999901
-      },
-      "movement": null,
-      "why": "Modello 23.3%, mercato no-vig 15.9%. Quota equa 4.30, disponibile 6.20 (Tipico). Scarto 7.4 punti percentuali: disaccordo moderato."
-    },
-    {
-      "id": "2c07c0c3ca22cd045e140f4054b91323:1",
-      "eventId": "2c07c0c3ca22cd045e140f4054b91323",
-      "sport": "soccer_france_ligue_one",
-      "league": "Ligue 1",
-      "home": "Marseille",
-      "away": "Nice",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "outcome": "1",
-      "model": 0.5845660460490557,
-      "market": {
-        "p": 0.47319150280036865,
-        "n": 6,
-        "odds": 2.07,
-        "book": "Coolbet",
-        "age": 0.025666388888888888,
-        "dispersion": 0.01177994637364388,
-        "prices": [
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 1.92
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 1.96
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 2.05
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 2.07
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 2.05
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 2
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 1.7106706876986177,
-        "edge": 0.11137454324868706,
-        "ev": 0.21005171532154532,
-        "gap": 0.11137454324868706,
-        "quality": 85.65867181327161,
-        "confidence": 58.46084768634259,
-        "category": "DA OSSERVARE",
-        "rank": 0.7301015453499018,
-        "eligible": false
-      },
-      "context": {
-        "teamN": 148,
-        "seasonN": 8,
-        "historyAgeDays": 42.035976840277776
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T19:45:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.461231903423861,
-        "awayXG": 1.4903239856591013,
-        "rho": -0.059999999999999894
-      },
-      "movement": null,
-      "why": "Modello 58.5%, mercato no-vig 47.3%. Quota equa 1.71, disponibile 2.07 (Coolbet). Scarto 11.1 punti percentuali: disaccordo forte, penalizzato."
-    },
-    {
-      "id": "2c07c0c3ca22cd045e140f4054b91323:X",
-      "eventId": "2c07c0c3ca22cd045e140f4054b91323",
-      "sport": "soccer_france_ligue_one",
-      "league": "Ligue 1",
-      "home": "Marseille",
-      "away": "Nice",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "outcome": "X",
-      "model": 0.19625982756156934,
-      "market": {
-        "p": 0.2626062526600939,
-        "n": 6,
-        "odds": 3.74,
-        "book": "Marathon Bet",
-        "age": 0.025666388888888888,
-        "dispersion": 0.0069403000450865004,
-        "prices": [
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 3.5
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 3.58
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 3.74
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 3.65
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 3.64
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 3.6
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 5.095286245914419,
-        "edge": -0.06634642509852456,
-        "ev": -0.2659882449197306,
-        "gap": 0.06634642509852456,
-        "quality": 85.65867181327161,
-        "confidence": 70.239598901859,
-        "category": "NO BET",
-        "rank": 0.5730542104981803,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 148,
-        "seasonN": 8,
-        "historyAgeDays": 42.035976840277776
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T19:45:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.461231903423861,
-        "awayXG": 1.4903239856591013,
-        "rho": -0.059999999999999894
-      },
-      "movement": null,
-      "why": "Modello 19.6%, mercato no-vig 26.3%. Quota equa 5.10, disponibile 3.74 (Marathon Bet). Scarto 6.6 punti percentuali: disaccordo moderato."
-    },
-    {
-      "id": "2c07c0c3ca22cd045e140f4054b91323:2",
-      "eventId": "2c07c0c3ca22cd045e140f4054b91323",
-      "sport": "soccer_france_ligue_one",
-      "league": "Ligue 1",
-      "home": "Marseille",
-      "away": "Nice",
-      "kickoff": "2026-12-06T19:45:00.000Z",
-      "outcome": "2",
-      "model": 0.21917412638937506,
-      "market": {
-        "p": 0.2642022445395375,
-        "n": 6,
-        "odds": 3.66,
-        "book": "BetOnline.ag",
-        "age": 0.025666388888888888,
-        "dispersion": 0.012360643892815326,
-        "prices": [
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 3.6
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 3.45
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 3.62
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 3.65
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 3.66
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 3.6
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 4.562582347076152,
-        "edge": -0.045028118150162444,
-        "ev": -0.19782269741488723,
-        "gap": 0.045028118150162444,
-        "quality": 85.65867181327161,
-        "confidence": 77.70100633378573,
-        "category": "NO BET",
-        "rank": 0.6066305439418506,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 148,
-        "seasonN": 8,
-        "historyAgeDays": 42.035976840277776
-      },
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-31T19:45:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.461231903423861,
-        "awayXG": 1.4903239856591013,
-        "rho": -0.059999999999999894
-      },
-      "movement": null,
-      "why": "Modello 21.9%, mercato no-vig 26.4%. Quota equa 4.56, disponibile 3.66 (BetOnline.ag). Scarto 4.5 punti percentuali: disaccordo moderato."
-    },
-    {
-      "id": "028e5ee425462599c489905e1781f155:1",
-      "eventId": "028e5ee425462599c489905e1781f155",
-      "sport": "basketball_nba",
-      "league": "NBA",
-      "home": "Houston Rockets",
-      "away": "Phoenix Suns",
-      "kickoff": "2026-12-06T20:40:00.000Z",
-      "outcome": "1",
-      "model": null,
-      "market": {
-        "p": 0.7797539949227378,
-        "n": 5,
-        "odds": 1.24,
-        "book": "Unibet (SE)",
-        "age": 0.042333055555555554,
-        "dispersion": 0.011579495186052613,
-        "prices": [
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 1.2
-          },
-          {
-            "key": "unibet_se",
-            "title": "Unibet (SE)",
-            "odds": 1.24
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 1.2
-          },
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 1.23
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 1.23
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 78.0% da 5 bookmaker; quota disponibile 1.24 (Unibet (SE))."
-    },
-    {
-      "id": "028e5ee425462599c489905e1781f155:2",
-      "eventId": "028e5ee425462599c489905e1781f155",
-      "sport": "basketball_nba",
-      "league": "NBA",
-      "home": "Houston Rockets",
-      "away": "Phoenix Suns",
-      "kickoff": "2026-12-06T20:40:00.000Z",
-      "outcome": "2",
-      "model": null,
-      "market": {
-        "p": 0.22024600507726227,
-        "n": 5,
-        "odds": 4.4,
-        "book": "Everygame",
-        "age": 0.042333055555555554,
-        "dispersion": 0.011579495186052557,
-        "prices": [
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 4.25
-          },
-          {
-            "key": "unibet_se",
-            "title": "Unibet (SE)",
-            "odds": 4.25
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 4.4
-          },
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 4.3
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 4.4
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 22.0% da 5 bookmaker; quota disponibile 4.40 (Everygame)."
-    },
-    {
-      "id": "98ce6561f79a35dda6053e2004aa78fc:1",
-      "eventId": "98ce6561f79a35dda6053e2004aa78fc",
-      "sport": "basketball_nba",
-      "league": "NBA",
-      "home": "Utah Jazz",
-      "away": "Milwaukee Bucks",
-      "kickoff": "2026-12-06T22:10:00.000Z",
-      "outcome": "1",
-      "model": null,
-      "market": {
-        "p": 0.5832575523247102,
-        "n": 5,
-        "odds": 1.67,
-        "book": "Everygame",
-        "age": 0.042333055555555554,
-        "dispersion": 0.008737813393195015,
-        "prices": [
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 1.59
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 1.62
-          },
-          {
-            "key": "unibet_se",
-            "title": "Unibet (SE)",
-            "odds": 1.64
-          },
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 1.64
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 1.67
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 58.3% da 5 bookmaker; quota disponibile 1.67 (Everygame)."
-    },
-    {
-      "id": "98ce6561f79a35dda6053e2004aa78fc:2",
-      "eventId": "98ce6561f79a35dda6053e2004aa78fc",
-      "sport": "basketball_nba",
-      "league": "NBA",
-      "home": "Utah Jazz",
-      "away": "Milwaukee Bucks",
-      "kickoff": "2026-12-06T22:10:00.000Z",
-      "outcome": "2",
-      "model": null,
-      "market": {
-        "p": 0.4167424476752898,
-        "n": 5,
-        "odds": 2.33,
-        "book": "Unibet (SE)",
-        "age": 0.042333055555555554,
-        "dispersion": 0.008737813393195126,
-        "prices": [
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 2.27
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 2.25
-          },
-          {
-            "key": "unibet_se",
-            "title": "Unibet (SE)",
-            "odds": 2.33
-          },
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 2.27
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 2.3
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "pending",
-      "generatedAt": "2026-12-06T17:06:48.399Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 41.7% da 5 bookmaker; quota disponibile 2.33 (Unibet (SE))."
-    }
-  ],
-  "quantInputs": {
-    "c392b1fa1b32963c5daf3a415a0dfc2a": {
-      "kind": "football",
-      "rates": {
-        "homeXG": 2.216389840239336,
-        "awayXG": 0.8094454856576799,
-        "rho": 0.010000000000000099
-      }
-    },
-    "93deed2cc6f80d75270abbb13437c51c": {
-      "kind": "football",
-      "rates": {
-        "homeXG": 0.9792704358910229,
-        "awayXG": 1.0404187869441506,
-        "rho": -0.009999999999999901
-      }
-    },
-    "24d5861f7f820bd4e070deaaa063fac9": {
-      "kind": "football",
-      "rates": {
-        "homeXG": 2.068970582846914,
-        "awayXG": 1.2826614995176957,
-        "rho": -0.009999999999999901
-      }
-    },
-    "2c07c0c3ca22cd045e140f4054b91323": {
-      "kind": "football",
-      "rates": {
-        "homeXG": 2.461231903423861,
-        "awayXG": 1.4903239856591013,
-        "rho": -0.059999999999999894
-      }
-    }
-  },
+  "picks": [],
+  "quantInputs": {},
   "selections": {
     "single": null,
     "combo": null,
-    "high": "93deed2cc6f80d75270abbb13437c51c:2"
+    "high": null
   },
   "given": [
     {
@@ -2193,10 +1021,10 @@
           "book": "Everygame"
         }
       ],
-      "status": "pending",
-      "pnl": null,
+      "status": "won",
+      "pnl": 2,
       "results": [
-        null
+        "0-3"
       ]
     }
   ],
@@ -2205,31 +1033,31 @@
       "league": "Serie A",
       "matches": 1613,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-06T17:06:56.371Z"
+      "downloadedAt": "2026-12-07T21:52:24.586Z"
     },
     {
       "league": "Premier League",
       "matches": 1608,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-06T17:07:03.759Z"
+      "downloadedAt": "2026-12-07T21:52:31.576Z"
     },
     {
       "league": "Liga",
       "matches": 1624,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-06T17:07:11.154Z"
+      "downloadedAt": "2026-12-07T21:52:38.588Z"
     },
     {
       "league": "Bundesliga",
       "matches": 1294,
       "lastMatch": "2026-10-31T17:30:00.000Z",
-      "downloadedAt": "2026-12-06T17:07:18.426Z"
+      "downloadedAt": "2026-12-07T21:52:45.446Z"
     },
     {
       "league": "Ligue 1",
       "matches": 1374,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-06T17:07:25.693Z"
+      "downloadedAt": "2026-12-07T21:52:52.297Z"
     }
   ],
   "diagnostics": [
@@ -2243,10 +1071,14 @@
     "Bundesliga: Understat non disponibile (Fonte non disponibile: JSON invalido); uso lo storico salvato.",
     "Ligue 1: Understat non disponibile (Fonte non disponibile: JSON invalido); uso lo storico salvato.",
     "Ligue 1: Understat non disponibile (Fonte non disponibile: JSON invalido); uso lo storico salvato.",
+    "Serie A: nessun evento ancora da iniziare oggi.",
     "Premier League: nessun evento ancora da iniziare oggi.",
+    "Liga: nessun evento ancora da iniziare oggi.",
     "Bundesliga: nessun evento ancora da iniziare oggi.",
+    "Ligue 1: nessun evento ancora da iniziare oggi.",
     "Champions League: nessun evento ancora da iniziare oggi.",
-    "Basketball Euroleague: nessun evento ancora da iniziare oggi."
+    "Basketball Euroleague: nessun evento ancora da iniziare oggi.",
+    "NBA: nessun evento ancora da iniziare oggi."
   ],
   "report": {
     "version": "dc-xg-180-audited-1",
@@ -2358,28 +1190,28 @@
   },
   "performance": {
     "VALORE": {
-      "n": 157,
-      "wins": 45,
+      "n": 160,
+      "wins": 46,
       "pnl": 26.029999999999998,
-      "fairPnl": -2.2612132803780156
+      "fairPnl": -2.493816119545972
     },
     "NO BET": {
-      "n": 285,
-      "wins": 103,
-      "pnl": -34.469999999999985,
-      "fairPnl": -3.5265793271566785
+      "n": 292,
+      "wins": 104,
+      "pnl": -40.179999999999986,
+      "fairPnl": -9.087607543926211
     },
     "DA OSSERVARE": {
-      "n": 78,
-      "wins": 23,
-      "pnl": -12.35,
-      "fairPnl": -18.18679308646338
+      "n": 79,
+      "wins": 24,
+      "pnl": -11.28,
+      "fairPnl": -17.476122398764762
     },
     "VALORE FORTE": {
-      "n": 20,
-      "wins": 9,
-      "pnl": 2.8499999999999996,
-      "fairPnl": -0.3341328277057407
+      "n": 21,
+      "wins": 10,
+      "pnl": 8.05,
+      "fairPnl": 2.964786006299419
     },
     "CONSENSO": {
       "n": 189,
@@ -2388,1530 +1220,8 @@
       "fairPnl": 0
     }
   },
-  "pendingOld": 345,
+  "pendingOld": 347,
   "history": [
-    {
-      "id": "19ee731602634e5c9e3106630e087464:2",
-      "eventId": "19ee731602634e5c9e3106630e087464",
-      "sport": "soccer_spain_la_liga",
-      "league": "Liga",
-      "home": "Deportivo La Coruña",
-      "away": "Levante",
-      "kickoff": "2026-10-16T19:00:00.000Z",
-      "outcome": "2",
-      "model": 0.3176610908332453,
-      "market": {
-        "p": 0.2704171057480917,
-        "n": 18,
-        "odds": 3.78,
-        "book": "Coolbet",
-        "age": 0.015726944444444446,
-        "dispersion": 0.019867468671974642,
-        "prices": [
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 3.58
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 3.5
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 3.78
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 3.4
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 3.5
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 3.45
-          },
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 3.45
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 3.3
-          },
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 3.62
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 3.5
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 3.7
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 3.56
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 3.4
-          },
-          {
-            "key": "unibet_nl",
-            "title": "Unibet (NL)",
-            "odds": 3.65
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 3.7
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 3.5
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 3.66
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 3.43
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 3.14800908533348,
-        "edge": 0.047243985085153595,
-        "ev": 0.20075892334966716,
-        "gap": 0.047243985085153595,
-        "quality": 47.415474236111116,
-        "confidence": 59.7491454782981,
-        "category": "DA OSSERVARE",
-        "rank": 0.6118765007103419,
-        "eligible": false
-      },
-      "context": {
-        "teamN": 8,
-        "seasonN": 7,
-        "historyAgeDays": 4.8803659375
-      },
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-12T19:00:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 1.8741532543724906,
-        "awayXG": 1.5527649551268907,
-        "rho": -0.0499999999999999
-      },
-      "movement": null,
-      "why": "Modello 31.8%, mercato no-vig 27.0%. Quota equa 3.15, disponibile 3.78 (Coolbet). Scarto 4.7 punti percentuali: disaccordo moderato.",
-      "result": "1-1",
-      "won": false,
-      "pnl": -1,
-      "fairPnl": -1
-    },
-    {
-      "id": "947bd5d924835af090d9cdc7bbdf10f6:1",
-      "eventId": "947bd5d924835af090d9cdc7bbdf10f6",
-      "sport": "soccer_germany_bundesliga",
-      "league": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "1. FC Köln",
-      "kickoff": "2026-10-16T18:30:00.000Z",
-      "outcome": "1",
-      "model": 0.4997953237469859,
-      "market": {
-        "p": 0.5152253782935815,
-        "n": 16,
-        "odds": 1.92,
-        "book": "Matchbook",
-        "age": 0.04044916666666667,
-        "dispersion": 0.02233939165772303,
-        "prices": [
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 1.78
-          },
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 1.92
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 1.85
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 1.85
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 1.82
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 1.78
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 1.8
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 1.89
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 1.71
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 1.75
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 1.92
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 1.83
-          },
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 1.86
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 1.86
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 1.87
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 1.83
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 2.000819040288251,
-        "edge": -0.015430054546595628,
-        "ev": -0.04039297840578715,
-        "gap": 0.015430054546595628,
-        "quality": 86.21408534722222,
-        "confidence": 88.26098875938597,
-        "category": "NO BET",
-        "rank": 0.6558167054589035,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 107,
-        "seasonN": 5,
-        "historyAgeDays": 5.7866159375
-      },
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-11T15:30:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.1173750973730536,
-        "awayXG": 1.5659679977024037,
-        "rho": -0.059999999999999894
-      },
-      "movement": null,
-      "why": "Modello 50.0%, mercato no-vig 51.5%. Quota equa 2.00, disponibile 1.92 (Matchbook). Scarto 1.5 punti percentuali: accordo alto.",
-      "result": "1-0",
-      "won": true,
-      "pnl": 0.9199999999999999,
-      "fairPnl": 1.0008190402882509
-    },
-    {
-      "id": "947bd5d924835af090d9cdc7bbdf10f6:X",
-      "eventId": "947bd5d924835af090d9cdc7bbdf10f6",
-      "sport": "soccer_germany_bundesliga",
-      "league": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "1. FC Köln",
-      "kickoff": "2026-10-16T18:30:00.000Z",
-      "outcome": "X",
-      "model": 0.21909270247372106,
-      "market": {
-        "p": 0.22495591564038533,
-        "n": 16,
-        "odds": 4.4,
-        "book": "Matchbook",
-        "age": 0.04044916666666667,
-        "dispersion": 0.01552157329024162,
-        "prices": [
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 4.1
-          },
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 4.37
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 4
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 4
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 4.3
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 4.2
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 4.25
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 4.3
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 4
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 4.1
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 4.4
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 4.09
-          },
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 4.3
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 4.3
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 4.25
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 4.2
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 4.564277991504278,
-        "edge": -0.005863213166664272,
-        "ev": -0.035992109115627224,
-        "gap": 0.005863213166664272,
-        "quality": 86.21408534722222,
-        "confidence": 91.60938324236196,
-        "category": "NO BET",
-        "rank": 0.6708844806322956,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 107,
-        "seasonN": 5,
-        "historyAgeDays": 5.7866159375
-      },
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-11T15:30:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.1173750973730536,
-        "awayXG": 1.5659679977024037,
-        "rho": -0.059999999999999894
-      },
-      "movement": null,
-      "why": "Modello 21.9%, mercato no-vig 22.5%. Quota equa 4.56, disponibile 4.40 (Matchbook). Scarto 0.6 punti percentuali: accordo alto.",
-      "result": "1-0",
-      "won": false,
-      "pnl": -1,
-      "fairPnl": -1
-    },
-    {
-      "id": "947bd5d924835af090d9cdc7bbdf10f6:2",
-      "eventId": "947bd5d924835af090d9cdc7bbdf10f6",
-      "sport": "soccer_germany_bundesliga",
-      "league": "Bundesliga",
-      "home": "Eintracht Frankfurt",
-      "away": "1. FC Köln",
-      "kickoff": "2026-10-16T18:30:00.000Z",
-      "outcome": "2",
-      "model": 0.28111197377929276,
-      "market": {
-        "p": 0.25981870606603313,
-        "n": 16,
-        "odds": 3.85,
-        "book": "Matchbook",
-        "age": 0.04044916666666667,
-        "dispersion": 0.02057815991448725,
-        "prices": [
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 3.7
-          },
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 3.76
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 3.5
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 3.5
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 3.45
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 3.35
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 3.58
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 3.7
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 3.55
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 3.65
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 3.85
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 3.62
-          },
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 3.6
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 3.83
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 3.78
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 3.75
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 3.5573013363889014,
-        "edge": 0.021293267713259623,
-        "ev": 0.08228109905027714,
-        "gap": 0.021293267713259623,
-        "quality": 86.21408534722222,
-        "confidence": 86.20886415105358,
-        "category": "VALORE",
-        "rank": 0.7288632437716849,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 107,
-        "seasonN": 5,
-        "historyAgeDays": 5.7866159375
-      },
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-11T15:30:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 2.1173750973730536,
-        "awayXG": 1.5659679977024037,
-        "rho": -0.059999999999999894
-      },
-      "movement": null,
-      "why": "Modello 28.1%, mercato no-vig 26.0%. Quota equa 3.56, disponibile 3.85 (Matchbook). Scarto 2.1 punti percentuali: accordo alto.",
-      "result": "1-0",
-      "won": false,
-      "pnl": -1,
-      "fairPnl": -1
-    },
-    {
-      "id": "54c60d688099d06339fc2875422403fc:1",
-      "eventId": "54c60d688099d06339fc2875422403fc",
-      "sport": "basketball_euroleague",
-      "league": "Basketball Euroleague",
-      "home": "KK Crvena zvezda",
-      "away": "Paris Basketball",
-      "kickoff": "2026-10-16T18:00:00.000Z",
-      "outcome": "1",
-      "model": null,
-      "market": {
-        "p": 0.7359201931788913,
-        "n": 15,
-        "odds": 1.33,
-        "book": "Betfair",
-        "age": 0.014615833333333333,
-        "dispersion": 0.022332864729771917,
-        "prices": [
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 1.33
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 1.3
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 1.28
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 1.3
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 1.33
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 1.28
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 1.28
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 1.29
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 1.29
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 1.31
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 1.22
-          },
-          {
-            "key": "unibet_se",
-            "title": "Unibet (SE)",
-            "odds": 1.3
-          },
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 1.29
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 1.31
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 1.32
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 73.6% da 15 bookmaker; quota disponibile 1.33 (Betfair).",
-      "result": "90-81",
-      "won": true,
-      "pnl": 0.33000000000000007,
-      "fairPnl": null
-    },
-    {
-      "id": "54c60d688099d06339fc2875422403fc:2",
-      "eventId": "54c60d688099d06339fc2875422403fc",
-      "sport": "basketball_euroleague",
-      "league": "Basketball Euroleague",
-      "home": "KK Crvena zvezda",
-      "away": "Paris Basketball",
-      "kickoff": "2026-10-16T18:00:00.000Z",
-      "outcome": "2",
-      "model": null,
-      "market": {
-        "p": 0.2640798068211087,
-        "n": 15,
-        "odds": 3.95,
-        "book": "Betfair",
-        "age": 0.014615833333333333,
-        "dispersion": 0.02233286472977203,
-        "prices": [
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 3.52
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 3.55
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 3.45
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 3.65
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 3.95
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 3.7
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 3.7
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 3.6
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 3.6
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 3.48
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 3.3
-          },
-          {
-            "key": "unibet_se",
-            "title": "Unibet (SE)",
-            "odds": 3.55
-          },
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 3.78
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 3.57
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 3.8
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 26.4% da 15 bookmaker; quota disponibile 3.95 (Betfair).",
-      "result": "90-81",
-      "won": false,
-      "pnl": -1,
-      "fairPnl": null
-    },
-    {
-      "id": "73a55f1ff29709c650a2490cb844f4b6:1",
-      "eventId": "73a55f1ff29709c650a2490cb844f4b6",
-      "sport": "basketball_euroleague",
-      "league": "Basketball Euroleague",
-      "home": "FC Barcelona Bàsquet",
-      "away": "Olympiacos",
-      "kickoff": "2026-10-16T18:30:00.000Z",
-      "outcome": "1",
-      "model": null,
-      "market": {
-        "p": 0.37887792552599797,
-        "n": 15,
-        "odds": 2.76,
-        "book": "Betfair",
-        "age": 0.014615833333333333,
-        "dispersion": 0.03405017921146947,
-        "prices": [
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 2.61
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 2.52
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 2.5
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 2.4
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 2.76
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 2.48
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 2.48
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 2.5
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 2.5
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 2.52
-          },
-          {
-            "key": "unibet_se",
-            "title": "Unibet (SE)",
-            "odds": 2.4
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 2.25
-          },
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 2.62
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 2.58
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 2.56
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 37.9% da 15 bookmaker; quota disponibile 2.76 (Betfair).",
-      "result": "100-105",
-      "won": false,
-      "pnl": -1,
-      "fairPnl": null
-    },
-    {
-      "id": "73a55f1ff29709c650a2490cb844f4b6:2",
-      "eventId": "73a55f1ff29709c650a2490cb844f4b6",
-      "sport": "basketball_euroleague",
-      "league": "Basketball Euroleague",
-      "home": "FC Barcelona Bàsquet",
-      "away": "Olympiacos",
-      "kickoff": "2026-10-16T18:30:00.000Z",
-      "outcome": "2",
-      "model": null,
-      "market": {
-        "p": 0.621122074474002,
-        "n": 15,
-        "odds": 1.56,
-        "book": "Unibet (SE)",
-        "age": 0.014615833333333333,
-        "dispersion": 0.03405017921146958,
-        "prices": [
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 1.53
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 1.53
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 1.54
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 1.52
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 1.56
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 1.54
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 1.54
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 1.53
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 1.53
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 1.5
-          },
-          {
-            "key": "unibet_se",
-            "title": "Unibet (SE)",
-            "odds": 1.56
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 1.47
-          },
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 1.52
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 1.55
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 1.54
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 62.1% da 15 bookmaker; quota disponibile 1.56 (Unibet (SE)).",
-      "result": "100-105",
-      "won": true,
-      "pnl": 0.56,
-      "fairPnl": null
-    },
-    {
-      "id": "4f1f13e8a42e6fbba4a12070c3dc728e:1",
-      "eventId": "4f1f13e8a42e6fbba4a12070c3dc728e",
-      "sport": "basketball_euroleague",
-      "league": "Basketball Euroleague",
-      "home": "Virtus Segafredo Bologna",
-      "away": "Saski Baskonia",
-      "kickoff": "2026-10-16T18:30:00.000Z",
-      "outcome": "1",
-      "model": null,
-      "market": {
-        "p": 0.6637675479693964,
-        "n": 15,
-        "odds": 1.47,
-        "book": "Unibet (NL)",
-        "age": 0.014615833333333333,
-        "dispersion": 0.03697629668503466,
-        "prices": [
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 1.42
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 1.43
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 1.44
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 1.41
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 1.47
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 1.44
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 1.44
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 1.4
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 1.4
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 1.41
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 1.38
-          },
-          {
-            "key": "unibet_nl",
-            "title": "Unibet (NL)",
-            "odds": 1.47
-          },
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 1.44
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 1.45
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 1.46
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 66.4% da 15 bookmaker; quota disponibile 1.47 (Unibet (NL)).",
-      "result": "86-78",
-      "won": true,
-      "pnl": 0.47,
-      "fairPnl": null
-    },
-    {
-      "id": "4f1f13e8a42e6fbba4a12070c3dc728e:2",
-      "eventId": "4f1f13e8a42e6fbba4a12070c3dc728e",
-      "sport": "basketball_euroleague",
-      "league": "Basketball Euroleague",
-      "home": "Virtus Segafredo Bologna",
-      "away": "Saski Baskonia",
-      "kickoff": "2026-10-16T18:30:00.000Z",
-      "outcome": "2",
-      "model": null,
-      "market": {
-        "p": 0.3362324520306036,
-        "n": 15,
-        "odds": 3.05,
-        "book": "Betfair",
-        "age": 0.014615833333333333,
-        "dispersion": 0.03697629668503455,
-        "prices": [
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 3.02
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 2.85
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 2.85
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 2.7
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 3.05
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 2.8
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 2.8
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 2.9
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 2.9
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 2.81
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 2.5
-          },
-          {
-            "key": "unibet_nl",
-            "title": "Unibet (NL)",
-            "odds": 2.65
-          },
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 2.92
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 2.85
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 2.82
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "closed",
-      "generatedAt": "2026-10-16T11:22:43.617Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 33.6% da 15 bookmaker; quota disponibile 3.05 (Betfair).",
-      "result": "86-78",
-      "won": false,
-      "pnl": -1,
-      "fairPnl": null
-    },
-    {
-      "id": "907639dade64cca45d1ab639195d201e:1",
-      "eventId": "907639dade64cca45d1ab639195d201e",
-      "sport": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Venezia",
-      "away": "Napoli",
-      "kickoff": "2026-10-17T13:00:00.000Z",
-      "outcome": "1",
-      "model": 0.20931336449792665,
-      "market": {
-        "p": 0.20565720606314547,
-        "n": 22,
-        "odds": 5.1,
-        "book": "Matchbook",
-        "age": 0.029838333333333335,
-        "dispersion": 0.028633703810495625,
-        "prices": [
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 4.65
-          },
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 4.5
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 4.5
-          },
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 4.3
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 4.1
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 4.55
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 4.3
-          },
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 4.83
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 4.55
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 4.8
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 4.7
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 4.4
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 4.4
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 5.1
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 4.5
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 4.5
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 5.1
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 4.67
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 4.6
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 4.85
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 4.8
-          },
-          {
-            "key": "betanysports",
-            "title": "BetAnything",
-            "odds": 4.85
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 4.777525803947915,
-        "edge": 0.003656158434781176,
-        "ev": 0.0674981589394259,
-        "gap": 0.003656158434781176,
-        "quality": 88.51885952160494,
-        "confidence": 93.4543702214377,
-        "category": "DA OSSERVARE",
-        "rank": 0.7535994035007103,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 44,
-        "seasonN": 6,
-        "historyAgeDays": 6.665132152777778
-      },
-      "status": "closed",
-      "generatedAt": "2026-10-17T10:42:47.418Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-16T18:45:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 1.2371191596304603,
-        "awayXG": 2.2126502652129085,
-        "rho": 0.045000000000000095
-      },
-      "movement": null,
-      "why": "Modello 20.9%, mercato no-vig 20.6%. Quota equa 4.78, disponibile 5.10 (Matchbook). Scarto 0.4 punti percentuali: accordo alto.",
-      "result": "1-0",
-      "won": true,
-      "pnl": 4.1,
-      "fairPnl": 3.777525803947915
-    },
-    {
-      "id": "907639dade64cca45d1ab639195d201e:X",
-      "eventId": "907639dade64cca45d1ab639195d201e",
-      "sport": "soccer_italy_serie_a",
-      "league": "Serie A",
-      "home": "Venezia",
-      "away": "Napoli",
-      "kickoff": "2026-10-17T13:00:00.000Z",
-      "outcome": "X",
-      "model": 0.19188418052643452,
-      "market": {
-        "p": 0.24245638418393914,
-        "n": 22,
-        "odds": 4.17,
-        "book": "1xBet",
-        "age": 0.029838333333333335,
-        "dispersion": 0.015539080818166018,
-        "prices": [
-          {
-            "key": "pinnacle",
-            "title": "Pinnacle",
-            "odds": 3.95
-          },
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 3.95
-          },
-          {
-            "key": "nordicbet",
-            "title": "Nordic Bet",
-            "odds": 3.85
-          },
-          {
-            "key": "unibet_fr",
-            "title": "Unibet (FR)",
-            "odds": 3.7
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 3.85
-          },
-          {
-            "key": "betsson",
-            "title": "Betsson",
-            "odds": 3.9
-          },
-          {
-            "key": "winamax_de",
-            "title": "Winamax (DE)",
-            "odds": 4
-          },
-          {
-            "key": "onexbet",
-            "title": "1xBet",
-            "odds": 4.17
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 3.9
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 3.8
-          },
-          {
-            "key": "marathonbet",
-            "title": "Marathon Bet",
-            "odds": 4.05
-          },
-          {
-            "key": "sport888",
-            "title": "888sport",
-            "odds": 3.8
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 3.8
-          },
-          {
-            "key": "betfair_ex_eu",
-            "title": "Betfair",
-            "odds": 4
-          },
-          {
-            "key": "pmu_fr",
-            "title": "PMU (FR)",
-            "odds": 3.85
-          },
-          {
-            "key": "leovegas_se",
-            "title": "LeoVegas (SE)",
-            "odds": 3.85
-          },
-          {
-            "key": "matchbook",
-            "title": "Matchbook",
-            "odds": 4
-          },
-          {
-            "key": "gtbets",
-            "title": "GTbets",
-            "odds": 3.94
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 3.85
-          },
-          {
-            "key": "betonlineag",
-            "title": "BetOnline.ag",
-            "odds": 3.95
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 3.9
-          },
-          {
-            "key": "betanysports",
-            "title": "BetAnything",
-            "odds": 3.95
-          }
-        ]
-      },
-      "analysis": {
-        "fair": 5.2114770339925816,
-        "edge": -0.050572203657504616,
-        "ev": -0.19984296720476802,
-        "gap": 0.050572203657504616,
-        "quality": 88.51885952160494,
-        "confidence": 77.0337543934845,
-        "category": "NO BET",
-        "rank": 0.6122084733354951,
-        "eligible": true
-      },
-      "context": {
-        "teamN": 44,
-        "seasonN": 6,
-        "historyAgeDays": 6.665132152777778
-      },
-      "status": "closed",
-      "generatedAt": "2026-10-17T10:42:47.418Z",
-      "version": "dc-xg-180-audited-1",
-      "trainingMax": "2026-10-16T18:45:00.000Z",
-      "marketQuality": null,
-      "rates": {
-        "homeXG": 1.2371191596304603,
-        "awayXG": 2.2126502652129085,
-        "rho": 0.045000000000000095
-      },
-      "movement": null,
-      "why": "Modello 19.2%, mercato no-vig 24.2%. Quota equa 5.21, disponibile 4.17 (1xBet). Scarto 5.1 punti percentuali: disaccordo moderato.",
-      "result": "1-0",
-      "won": false,
-      "pnl": -1,
-      "fairPnl": -1
-    },
     {
       "id": "907639dade64cca45d1ab639195d201e:2",
       "eventId": "907639dade64cca45d1ab639195d201e",
@@ -35334,6 +32644,972 @@
       "won": true,
       "pnl": 2.65,
       "fairPnl": 2.349109909092425
+    },
+    {
+      "id": "c392b1fa1b32963c5daf3a415a0dfc2a:1",
+      "eventId": "c392b1fa1b32963c5daf3a415a0dfc2a",
+      "sport": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "AC Milan",
+      "away": "Parma",
+      "kickoff": "2026-12-06T19:45:00.000Z",
+      "outcome": "1",
+      "model": 0.6949406594721524,
+      "market": {
+        "p": 0.7467556423265856,
+        "n": 6,
+        "odds": 1.29,
+        "book": "MyBookie.ag",
+        "age": 0.022333055555555554,
+        "dispersion": 0.036482270977611475,
+        "prices": [
+          {
+            "key": "mybookieag",
+            "title": "MyBookie.ag",
+            "odds": 1.29
+          },
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 1.18
+          },
+          {
+            "key": "leovegas_se",
+            "title": "LeoVegas (SE)",
+            "odds": 1.24
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 1.23
+          },
+          {
+            "key": "gtbets",
+            "title": "GTbets",
+            "odds": 1.23
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 1.28
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 1.4389717832304671,
+        "edge": -0.0518149828544332,
+        "ev": -0.10352654928092331,
+        "gap": 0.0518149828544332,
+        "quality": 88.83691255401234,
+        "confidence": 76.76692313173542,
+        "category": "NO BET",
+        "rank": 0.6119618917548464,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 85,
+        "seasonN": 9,
+        "historyAgeDays": 38.98389350694445
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T19:45:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.216389840239336,
+        "awayXG": 0.8094454856576799,
+        "rho": 0.010000000000000099
+      },
+      "movement": null,
+      "why": "Modello 69.5%, mercato no-vig 74.7%. Quota equa 1.44, disponibile 1.29 (MyBookie.ag). Scarto 5.2 punti percentuali: disaccordo moderato.",
+      "result": "1-0",
+      "won": true,
+      "pnl": 0.29000000000000004,
+      "fairPnl": 0.43897178323046715
+    },
+    {
+      "id": "c392b1fa1b32963c5daf3a415a0dfc2a:X",
+      "eventId": "c392b1fa1b32963c5daf3a415a0dfc2a",
+      "sport": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "AC Milan",
+      "away": "Parma",
+      "kickoff": "2026-12-06T19:45:00.000Z",
+      "outcome": "X",
+      "model": 0.1815825228019159,
+      "market": {
+        "p": 0.16064246890884906,
+        "n": 6,
+        "odds": 6,
+        "book": "Betclic (FR)",
+        "age": 0.022333055555555554,
+        "dispersion": 0.01743350388842113,
+        "prices": [
+          {
+            "key": "mybookieag",
+            "title": "MyBookie.ag",
+            "odds": 5.6
+          },
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 6
+          },
+          {
+            "key": "leovegas_se",
+            "title": "LeoVegas (SE)",
+            "odds": 5.5
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 6
+          },
+          {
+            "key": "gtbets",
+            "title": "GTbets",
+            "odds": 5.81
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 5.75
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 5.507137936897576,
+        "edge": 0.02094005389306683,
+        "ev": 0.08949513681149535,
+        "gap": 0.02094005389306683,
+        "quality": 88.83691255401234,
+        "confidence": 87.57314826821366,
+        "category": "VALORE",
+        "rank": 0.7500850416804938,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 85,
+        "seasonN": 9,
+        "historyAgeDays": 38.98389350694445
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T19:45:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.216389840239336,
+        "awayXG": 0.8094454856576799,
+        "rho": 0.010000000000000099
+      },
+      "movement": null,
+      "why": "Modello 18.2%, mercato no-vig 16.1%. Quota equa 5.51, disponibile 6.00 (Betclic (FR)). Scarto 2.1 punti percentuali: accordo alto.",
+      "result": "1-0",
+      "won": false,
+      "pnl": -1,
+      "fairPnl": -1
+    },
+    {
+      "id": "c392b1fa1b32963c5daf3a415a0dfc2a:2",
+      "eventId": "c392b1fa1b32963c5daf3a415a0dfc2a",
+      "sport": "soccer_italy_serie_a",
+      "league": "Serie A",
+      "home": "AC Milan",
+      "away": "Parma",
+      "kickoff": "2026-12-06T19:45:00.000Z",
+      "outcome": "2",
+      "model": 0.1234768177259312,
+      "market": {
+        "p": 0.09260188876456521,
+        "n": 6,
+        "odds": 11,
+        "book": "Unibet (FR)",
+        "age": 0.022333055555555554,
+        "dispersion": 0.01904876708919022,
+        "prices": [
+          {
+            "key": "mybookieag",
+            "title": "MyBookie.ag",
+            "odds": 9.3
+          },
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 11
+          },
+          {
+            "key": "leovegas_se",
+            "title": "LeoVegas (SE)",
+            "odds": 10
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 10
+          },
+          {
+            "key": "gtbets",
+            "title": "GTbets",
+            "odds": 9.93
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 10
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 8.098686202130647,
+        "edge": 0.030874928961365997,
+        "ev": 0.3582449949852433,
+        "gap": 0.030874928961365997,
+        "quality": 88.83691255401234,
+        "confidence": 84.09594199430894,
+        "category": "VALORE",
+        "rank": 0.8949424766364273,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 85,
+        "seasonN": 9,
+        "historyAgeDays": 38.98389350694445
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T19:45:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.216389840239336,
+        "awayXG": 0.8094454856576799,
+        "rho": 0.010000000000000099
+      },
+      "movement": null,
+      "why": "Modello 12.3%, mercato no-vig 9.3%. Quota equa 8.10, disponibile 11.00 (Unibet (FR)). Scarto 3.1 punti percentuali: disaccordo moderato.",
+      "result": "1-0",
+      "won": false,
+      "pnl": -1,
+      "fairPnl": -1
+    },
+    {
+      "id": "93deed2cc6f80d75270abbb13437c51c:1",
+      "eventId": "93deed2cc6f80d75270abbb13437c51c",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Getafe",
+      "away": "Valencia",
+      "kickoff": "2026-12-06T17:30:00.000Z",
+      "outcome": "1",
+      "model": 0.329456937574729,
+      "market": {
+        "p": 0.34902613928554216,
+        "n": 5,
+        "odds": 2.75,
+        "book": "Tipico",
+        "age": 0.03872194444444445,
+        "dispersion": 0.010684560400025689,
+        "prices": [
+          {
+            "key": "codere_it",
+            "title": "Codere (IT)",
+            "odds": 2.7
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 2.75
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 2.72
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 2.62
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 2.7
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 3.0352980494550224,
+        "edge": -0.019569201710813167,
+        "ev": -0.09399342166949531,
+        "gap": 0.019569201710813167,
+        "quality": 90.4387644058642,
+        "confidence": 88.71915023570614,
+        "category": "NO BET",
+        "rank": 0.6705524692782703,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 162,
+        "seasonN": 10,
+        "historyAgeDays": 43.02556017361111
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 0.9792704358910229,
+        "awayXG": 1.0404187869441506,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 32.9%, mercato no-vig 34.9%. Quota equa 3.04, disponibile 2.75 (Tipico). Scarto 2.0 punti percentuali: accordo alto.",
+      "result": "0-3",
+      "won": false,
+      "pnl": -1,
+      "fairPnl": -1
+    },
+    {
+      "id": "93deed2cc6f80d75270abbb13437c51c:X",
+      "eventId": "93deed2cc6f80d75270abbb13437c51c",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Getafe",
+      "away": "Valencia",
+      "kickoff": "2026-12-06T17:30:00.000Z",
+      "outcome": "X",
+      "model": 0.3091926880903706,
+      "market": {
+        "p": 0.32880927972996676,
+        "n": 5,
+        "odds": 2.95,
+        "book": "Tipico",
+        "age": 0.03872194444444445,
+        "dispersion": 0.01285012215678566,
+        "prices": [
+          {
+            "key": "codere_it",
+            "title": "Codere (IT)",
+            "odds": 2.85
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 2.95
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 2.85
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 2.82
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 2.85
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 3.2342291345121357,
+        "edge": -0.01961659163959617,
+        "ev": -0.0878815701334067,
+        "gap": 0.01961659163959617,
+        "quality": 90.4387644058642,
+        "confidence": 88.70256376063207,
+        "category": "NO BET",
+        "rank": 0.6704778301404369,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 162,
+        "seasonN": 10,
+        "historyAgeDays": 43.02556017361111
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 0.9792704358910229,
+        "awayXG": 1.0404187869441506,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 30.9%, mercato no-vig 32.9%. Quota equa 3.23, disponibile 2.95 (Tipico). Scarto 2.0 punti percentuali: accordo alto.",
+      "result": "0-3",
+      "won": false,
+      "pnl": -1,
+      "fairPnl": -1
+    },
+    {
+      "id": "93deed2cc6f80d75270abbb13437c51c:2",
+      "eventId": "93deed2cc6f80d75270abbb13437c51c",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Getafe",
+      "away": "Valencia",
+      "kickoff": "2026-12-06T17:30:00.000Z",
+      "outcome": "2",
+      "model": 0.3613503743349006,
+      "market": {
+        "p": 0.32216458098449097,
+        "n": 5,
+        "odds": 3,
+        "book": "Everygame",
+        "age": 0.03872194444444445,
+        "dispersion": 0.02092147316073273,
+        "prices": [
+          {
+            "key": "codere_it",
+            "title": "Codere (IT)",
+            "odds": 2.95
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 2.8
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 2.95
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 2.92
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 3
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 2.7673971608320436,
+        "edge": 0.039185793350409615,
+        "ev": 0.08405112300470163,
+        "gap": 0.039185793350409615,
+        "quality": 90.4387644058642,
+        "confidence": 81.85334316184738,
+        "category": "VALORE",
+        "rank": 0.7237074604506074,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 162,
+        "seasonN": 10,
+        "historyAgeDays": 43.02556017361111
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 0.9792704358910229,
+        "awayXG": 1.0404187869441506,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 36.1%, mercato no-vig 32.2%. Quota equa 2.77, disponibile 3.00 (Everygame). Scarto 3.9 punti percentuali: disaccordo moderato.",
+      "result": "0-3",
+      "won": true,
+      "pnl": 2,
+      "fairPnl": 1.7673971608320436
+    },
+    {
+      "id": "24d5861f7f820bd4e070deaaa063fac9:1",
+      "eventId": "24d5861f7f820bd4e070deaaa063fac9",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Atlético Madrid",
+      "away": "Real Betis",
+      "kickoff": "2026-12-06T20:00:00.000Z",
+      "outcome": "1",
+      "model": 0.5543238562913435,
+      "market": {
+        "p": 0.6282344273942944,
+        "n": 5,
+        "odds": 1.53,
+        "book": "Everygame",
+        "age": 0.03872194444444445,
+        "dispersion": 0.020644510227067037,
+        "prices": [
+          {
+            "key": "codere_it",
+            "title": "Codere (IT)",
+            "odds": 1.52
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 1.47
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 1.48
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 1.5
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 1.53
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 1.803999572903852,
+        "edge": -0.07391057110295085,
+        "ev": -0.15188449987424446,
+        "gap": 0.07391057110295085,
+        "quality": 91.96191255401234,
+        "confidence": 70.3850876151246,
+        "category": "NO BET",
+        "rank": 0.5926186319300977,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 163,
+        "seasonN": 11,
+        "historyAgeDays": 36.17139350694445
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.068970582846914,
+        "awayXG": 1.2826614995176957,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 55.4%, mercato no-vig 62.8%. Quota equa 1.80, disponibile 1.53 (Everygame). Scarto 7.4 punti percentuali: disaccordo moderato.",
+      "result": "5-6",
+      "won": false,
+      "pnl": -1,
+      "fairPnl": -1
+    },
+    {
+      "id": "24d5861f7f820bd4e070deaaa063fac9:X",
+      "eventId": "24d5861f7f820bd4e070deaaa063fac9",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Atlético Madrid",
+      "away": "Real Betis",
+      "kickoff": "2026-12-06T20:00:00.000Z",
+      "outcome": "X",
+      "model": 0.21305951645581464,
+      "market": {
+        "p": 0.21297302032184734,
+        "n": 5,
+        "odds": 4.6,
+        "book": "Tipico",
+        "age": 0.03872194444444445,
+        "dispersion": 0.014407824205588005,
+        "prices": [
+          {
+            "key": "codere_it",
+            "title": "Codere (IT)",
+            "odds": 4.4
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 4.6
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 4.4
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 4.4
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 4.33
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 4.693524216306879,
+        "edge": 0.00008649613396730094,
+        "ev": -0.01992622430325275,
+        "gap": 0.00008649613396730094,
+        "quality": 91.96191255401234,
+        "confidence": 96.22351385426886,
+        "category": "NO BET",
+        "rank": 0.7088915500062469,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 163,
+        "seasonN": 11,
+        "historyAgeDays": 36.17139350694445
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.068970582846914,
+        "awayXG": 1.2826614995176957,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 21.3%, mercato no-vig 21.3%. Quota equa 4.69, disponibile 4.60 (Tipico). Scarto 0.0 punti percentuali: accordo alto.",
+      "result": "5-6",
+      "won": false,
+      "pnl": -1,
+      "fairPnl": -1
+    },
+    {
+      "id": "24d5861f7f820bd4e070deaaa063fac9:2",
+      "eventId": "24d5861f7f820bd4e070deaaa063fac9",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Atlético Madrid",
+      "away": "Real Betis",
+      "kickoff": "2026-12-06T20:00:00.000Z",
+      "outcome": "2",
+      "model": 0.23261662725284193,
+      "market": {
+        "p": 0.15879255228385836,
+        "n": 5,
+        "odds": 6.2,
+        "book": "Tipico",
+        "age": 0.03872194444444445,
+        "dispersion": 0.012800542855404107,
+        "prices": [
+          {
+            "key": "codere_it",
+            "title": "Codere (IT)",
+            "odds": 5.8
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 6.2
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 5.6
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 6.1
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 6
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 4.29891883400516,
+        "edge": 0.07382407496898358,
+        "ev": 0.44222308896761997,
+        "gap": 0.07382407496898358,
+        "quality": 91.96191255401234,
+        "confidence": 70.41536126201315,
+        "category": "VALORE FORTE",
+        "rank": 0.8427548633410962,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 163,
+        "seasonN": 11,
+        "historyAgeDays": 36.17139350694445
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.068970582846914,
+        "awayXG": 1.2826614995176957,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 23.3%, mercato no-vig 15.9%. Quota equa 4.30, disponibile 6.20 (Tipico). Scarto 7.4 punti percentuali: disaccordo moderato.",
+      "result": "5-6",
+      "won": true,
+      "pnl": 5.2,
+      "fairPnl": 3.2989188340051596
+    },
+    {
+      "id": "2c07c0c3ca22cd045e140f4054b91323:1",
+      "eventId": "2c07c0c3ca22cd045e140f4054b91323",
+      "sport": "soccer_france_ligue_one",
+      "league": "Ligue 1",
+      "home": "Marseille",
+      "away": "Nice",
+      "kickoff": "2026-12-06T19:45:00.000Z",
+      "outcome": "1",
+      "model": 0.5845660460490557,
+      "market": {
+        "p": 0.47319150280036865,
+        "n": 6,
+        "odds": 2.07,
+        "book": "Coolbet",
+        "age": 0.025666388888888888,
+        "dispersion": 0.01177994637364388,
+        "prices": [
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 1.92
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 1.96
+          },
+          {
+            "key": "marathonbet",
+            "title": "Marathon Bet",
+            "odds": 2.05
+          },
+          {
+            "key": "coolbet",
+            "title": "Coolbet",
+            "odds": 2.07
+          },
+          {
+            "key": "betonlineag",
+            "title": "BetOnline.ag",
+            "odds": 2.05
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 2
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 1.7106706876986177,
+        "edge": 0.11137454324868706,
+        "ev": 0.21005171532154532,
+        "gap": 0.11137454324868706,
+        "quality": 85.65867181327161,
+        "confidence": 58.46084768634259,
+        "category": "DA OSSERVARE",
+        "rank": 0.7301015453499018,
+        "eligible": false
+      },
+      "context": {
+        "teamN": 148,
+        "seasonN": 8,
+        "historyAgeDays": 42.035976840277776
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T19:45:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.461231903423861,
+        "awayXG": 1.4903239856591013,
+        "rho": -0.059999999999999894
+      },
+      "movement": null,
+      "why": "Modello 58.5%, mercato no-vig 47.3%. Quota equa 1.71, disponibile 2.07 (Coolbet). Scarto 11.1 punti percentuali: disaccordo forte, penalizzato.",
+      "result": "1-0",
+      "won": true,
+      "pnl": 1.0699999999999998,
+      "fairPnl": 0.7106706876986177
+    },
+    {
+      "id": "2c07c0c3ca22cd045e140f4054b91323:X",
+      "eventId": "2c07c0c3ca22cd045e140f4054b91323",
+      "sport": "soccer_france_ligue_one",
+      "league": "Ligue 1",
+      "home": "Marseille",
+      "away": "Nice",
+      "kickoff": "2026-12-06T19:45:00.000Z",
+      "outcome": "X",
+      "model": 0.19625982756156934,
+      "market": {
+        "p": 0.2626062526600939,
+        "n": 6,
+        "odds": 3.74,
+        "book": "Marathon Bet",
+        "age": 0.025666388888888888,
+        "dispersion": 0.0069403000450865004,
+        "prices": [
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 3.5
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 3.58
+          },
+          {
+            "key": "marathonbet",
+            "title": "Marathon Bet",
+            "odds": 3.74
+          },
+          {
+            "key": "coolbet",
+            "title": "Coolbet",
+            "odds": 3.65
+          },
+          {
+            "key": "betonlineag",
+            "title": "BetOnline.ag",
+            "odds": 3.64
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 3.6
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 5.095286245914419,
+        "edge": -0.06634642509852456,
+        "ev": -0.2659882449197306,
+        "gap": 0.06634642509852456,
+        "quality": 85.65867181327161,
+        "confidence": 70.239598901859,
+        "category": "NO BET",
+        "rank": 0.5730542104981803,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 148,
+        "seasonN": 8,
+        "historyAgeDays": 42.035976840277776
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T19:45:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.461231903423861,
+        "awayXG": 1.4903239856591013,
+        "rho": -0.059999999999999894
+      },
+      "movement": null,
+      "why": "Modello 19.6%, mercato no-vig 26.3%. Quota equa 5.10, disponibile 3.74 (Marathon Bet). Scarto 6.6 punti percentuali: disaccordo moderato.",
+      "result": "1-0",
+      "won": false,
+      "pnl": -1,
+      "fairPnl": -1
+    },
+    {
+      "id": "2c07c0c3ca22cd045e140f4054b91323:2",
+      "eventId": "2c07c0c3ca22cd045e140f4054b91323",
+      "sport": "soccer_france_ligue_one",
+      "league": "Ligue 1",
+      "home": "Marseille",
+      "away": "Nice",
+      "kickoff": "2026-12-06T19:45:00.000Z",
+      "outcome": "2",
+      "model": 0.21917412638937506,
+      "market": {
+        "p": 0.2642022445395375,
+        "n": 6,
+        "odds": 3.66,
+        "book": "BetOnline.ag",
+        "age": 0.025666388888888888,
+        "dispersion": 0.012360643892815326,
+        "prices": [
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 3.6
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 3.45
+          },
+          {
+            "key": "marathonbet",
+            "title": "Marathon Bet",
+            "odds": 3.62
+          },
+          {
+            "key": "coolbet",
+            "title": "Coolbet",
+            "odds": 3.65
+          },
+          {
+            "key": "betonlineag",
+            "title": "BetOnline.ag",
+            "odds": 3.66
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 3.6
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 4.562582347076152,
+        "edge": -0.045028118150162444,
+        "ev": -0.19782269741488723,
+        "gap": 0.045028118150162444,
+        "quality": 85.65867181327161,
+        "confidence": 77.70100633378573,
+        "category": "NO BET",
+        "rank": 0.6066305439418506,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 148,
+        "seasonN": 8,
+        "historyAgeDays": 42.035976840277776
+      },
+      "status": "closed",
+      "generatedAt": "2026-12-06T17:06:48.399Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T19:45:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 2.461231903423861,
+        "awayXG": 1.4903239856591013,
+        "rho": -0.059999999999999894
+      },
+      "movement": null,
+      "why": "Modello 21.9%, mercato no-vig 26.4%. Quota equa 4.56, disponibile 3.66 (BetOnline.ag). Scarto 4.5 punti percentuali: disaccordo moderato.",
+      "result": "1-0",
+      "won": false,
+      "pnl": -1,
+      "fairPnl": -1
     }
   ],
   "limits": [
@@ -35356,8 +33632,8 @@
   },
   "fixtureInfo": {
     "kind": "last-successful-snapshot",
-    "capturedAt": "2026-12-06T17:06:48.399Z",
-    "generation": "eeaa4b76-bf87-489a-b14d-86944d9e6f87",
+    "capturedAt": "2026-12-07T21:52:17.141Z",
+    "generation": "9baf7e0e-c087-4500-a74e-b6ee61a0448d",
     "sources": [
       "The Odds API v4: eventi e quote h2h",
       "Understat: xG storici"
