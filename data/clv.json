@@ -6474,5 +6474,25 @@
     "closingOdds": null,
     "closingAt": null,
     "clv": null
+  },
+  {
+    "id": "c12d606772a0fb6a8391f1fb99b89f91:2|betsson|dc-xg-180-audited-1",
+    "eventId": "c12d606772a0fb6a8391f1fb99b89f91",
+    "sport": "soccer_spain_la_liga",
+    "home": "Barcelona",
+    "away": "Real Sociedad",
+    "kickoff": "2026-12-19T20:00:00.000Z",
+    "market": "h2h",
+    "outcome": "2",
+    "book": "betsson",
+    "bookTitle": "Betsson",
+    "entryAt": "2026-12-19T19:49:53.141Z",
+    "entryOdds": 16.5,
+    "modelProbability": 0.07124156809021112,
+    "modelVersion": "dc-xg-180-audited-1",
+    "status": "pending",
+    "closingOdds": null,
+    "closingAt": null,
+    "clv": null
   }
 ]

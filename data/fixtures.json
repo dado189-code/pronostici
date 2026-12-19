@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "dataPipelineVersion": 1,
-  "generation": "d3319cf3-6e18-4112-bade-08738ffb9614",
-  "generatedAt": "2026-12-18T20:30:44.583Z",
-  "day": "2026-12-18",
+  "generation": "7614895c-0653-4249-a6bd-d8daf38b4f63",
+  "generatedAt": "2026-12-19T19:49:53.141Z",
+  "day": "2026-12-19",
   "zone": "Europe/Rome",
   "version": "dc-xg-180-audited-1",
   "policy": {
@@ -39,8 +39,270 @@
     ],
     "consensusBooks": 3
   },
-  "picks": [],
-  "quantInputs": {},
+  "picks": [
+    {
+      "id": "c12d606772a0fb6a8391f1fb99b89f91:1",
+      "eventId": "c12d606772a0fb6a8391f1fb99b89f91",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "kickoff": "2026-12-19T20:00:00.000Z",
+      "outcome": "1",
+      "model": 0.8288899926953442,
+      "market": {
+        "p": 0.8284998453056277,
+        "n": 7,
+        "odds": 1.14,
+        "book": "Winamax (DE)",
+        "age": 0.01948361111111111,
+        "dispersion": 0.031781453515195124,
+        "prices": [
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 1.12
+          },
+          {
+            "key": "winamax_de",
+            "title": "Winamax (DE)",
+            "odds": 1.14
+          },
+          {
+            "key": "winamax_fr",
+            "title": "Winamax (FR)",
+            "odds": 1.13
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 1.13
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 1.12
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 1.13
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 1.12
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 1.2064327097836571,
+        "edge": 0.00039014738971654417,
+        "ev": -0.05506540832730766,
+        "gap": 0.00039014738971654417,
+        "quality": 87.75619048096708,
+        "confidence": 94.28878875966402,
+        "category": "NO BET",
+        "rank": 0.6875681208613893,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 162,
+        "seasonN": 10,
+        "historyAgeDays": 55.09714283564815
+      },
+      "status": "pending",
+      "generatedAt": "2026-12-19T19:49:53.141Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 3.66454881822118,
+        "awayXG": 1.1244696938789205,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 82.9%, mercato no-vig 82.8%. Quota equa 1.21, disponibile 1.14 (Winamax (DE)). Scarto 0.0 punti percentuali: accordo alto."
+    },
+    {
+      "id": "c12d606772a0fb6a8391f1fb99b89f91:X",
+      "eventId": "c12d606772a0fb6a8391f1fb99b89f91",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "kickoff": "2026-12-19T20:00:00.000Z",
+      "outcome": "X",
+      "model": 0.09986843921444431,
+      "market": {
+        "p": 0.09792031231947713,
+        "n": 7,
+        "odds": 10,
+        "book": "Tipico",
+        "age": 0.01948361111111111,
+        "dispersion": 0.011196287927928164,
+        "prices": [
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 10
+          },
+          {
+            "key": "winamax_de",
+            "title": "Winamax (DE)",
+            "odds": 9.5
+          },
+          {
+            "key": "winamax_fr",
+            "title": "Winamax (FR)",
+            "odds": 9
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 9.75
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 10
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 9.1
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 9.5
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 10.01317340959672,
+        "edge": 0.0019481268949671782,
+        "ev": -0.001315607855556844,
+        "gap": 0.0019481268949671782,
+        "quality": 87.75619048096708,
+        "confidence": 93.7434959328263,
+        "category": "NO BET",
+        "rank": 0.6851143031406196,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 162,
+        "seasonN": 10,
+        "historyAgeDays": 55.09714283564815
+      },
+      "status": "pending",
+      "generatedAt": "2026-12-19T19:49:53.141Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 3.66454881822118,
+        "awayXG": 1.1244696938789205,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 10.0%, mercato no-vig 9.8%. Quota equa 10.01, disponibile 10.00 (Tipico). Scarto 0.2 punti percentuali: accordo alto."
+    },
+    {
+      "id": "c12d606772a0fb6a8391f1fb99b89f91:2",
+      "eventId": "c12d606772a0fb6a8391f1fb99b89f91",
+      "sport": "soccer_spain_la_liga",
+      "league": "Liga",
+      "home": "Barcelona",
+      "away": "Real Sociedad",
+      "kickoff": "2026-12-19T20:00:00.000Z",
+      "outcome": "2",
+      "model": 0.07124156809021112,
+      "market": {
+        "p": 0.07357984237489527,
+        "n": 7,
+        "odds": 16.5,
+        "book": "Betsson",
+        "age": 0.01948361111111111,
+        "dispersion": 0.02984801337011366,
+        "prices": [
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 12
+          },
+          {
+            "key": "winamax_de",
+            "title": "Winamax (DE)",
+            "odds": 11.5
+          },
+          {
+            "key": "winamax_fr",
+            "title": "Winamax (FR)",
+            "odds": 10.5
+          },
+          {
+            "key": "betclic_fr",
+            "title": "Betclic (FR)",
+            "odds": 10.75
+          },
+          {
+            "key": "tipico_de",
+            "title": "Tipico",
+            "odds": 15
+          },
+          {
+            "key": "betsson",
+            "title": "Betsson",
+            "odds": 16.5
+          },
+          {
+            "key": "everygame",
+            "title": "Everygame",
+            "odds": 15
+          }
+        ]
+      },
+      "analysis": {
+        "fair": 14.036748864563581,
+        "edge": -0.0023382742846841525,
+        "ev": 0.17548587348848343,
+        "gap": 0.0023382742846841525,
+        "quality": 87.75619048096708,
+        "confidence": 93.60694434642537,
+        "category": "NO BET",
+        "rank": 0.8599856944902988,
+        "eligible": true
+      },
+      "context": {
+        "teamN": 162,
+        "seasonN": 10,
+        "historyAgeDays": 55.09714283564815
+      },
+      "status": "pending",
+      "generatedAt": "2026-12-19T19:49:53.141Z",
+      "version": "dc-xg-180-audited-1",
+      "trainingMax": "2026-10-31T20:00:00.000Z",
+      "marketQuality": null,
+      "rates": {
+        "homeXG": 3.66454881822118,
+        "awayXG": 1.1244696938789205,
+        "rho": -0.009999999999999901
+      },
+      "movement": null,
+      "why": "Modello 7.1%, mercato no-vig 7.4%. Quota equa 14.04, disponibile 16.50 (Betsson). Scarto 0.2 punti percentuali: accordo alto."
+    }
+  ],
+  "quantInputs": {
+    "c12d606772a0fb6a8391f1fb99b89f91": {
+      "kind": "football",
+      "rates": {
+        "homeXG": 3.66454881822118,
+        "awayXG": 1.1244696938789205,
+        "rho": -0.009999999999999901
+      }
+    }
+  },
   "selections": {
     "single": null,
     "combo": null,
@@ -1033,31 +1295,31 @@
       "league": "Serie A",
       "matches": 1613,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-18T20:30:52.246Z"
+      "downloadedAt": "2026-12-19T19:50:01.227Z"
     },
     {
       "league": "Premier League",
       "matches": 1608,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-18T20:30:59.400Z"
+      "downloadedAt": "2026-12-19T19:50:08.538Z"
     },
     {
       "league": "Liga",
       "matches": 1624,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-18T20:31:06.595Z"
+      "downloadedAt": "2026-12-19T19:50:15.900Z"
     },
     {
       "league": "Bundesliga",
       "matches": 1294,
       "lastMatch": "2026-10-31T17:30:00.000Z",
-      "downloadedAt": "2026-12-18T20:31:13.622Z"
+      "downloadedAt": "2026-12-19T19:50:23.118Z"
     },
     {
       "league": "Ligue 1",
       "matches": 1374,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-18T20:31:20.701Z"
+      "downloadedAt": "2026-12-19T19:50:30.334Z"
     }
   ],
   "diagnostics": [
@@ -1073,7 +1335,6 @@
     "Ligue 1: Understat non disponibile (Fonte non disponibile: JSON invalido); uso lo storico salvato.",
     "Serie A: nessun evento ancora da iniziare oggi.",
     "Premier League: nessun evento ancora da iniziare oggi.",
-    "Liga: nessun evento ancora da iniziare oggi.",
     "Bundesliga: nessun evento ancora da iniziare oggi.",
     "Ligue 1: nessun evento ancora da iniziare oggi.",
     "Champions League: nessun evento ancora da iniziare oggi.",
@@ -1220,7 +1481,7 @@
       "fairPnl": 0
     }
   },
-  "pendingOld": 351,
+  "pendingOld": 353,
   "history": [
     {
       "id": "bfefc309177723410230fee52f650315:X",
@@ -33415,17 +33676,17 @@
     "Storico precedente conservato in data/storico.json; escluso dal nuovo rendimento perché non ha identità verificabile per tutte le righe."
   ],
   "clvSummary": {
-    "tracked": 323,
+    "tracked": 324,
     "closed": 16,
-    "pending": 0,
+    "pending": 1,
     "missing": 307,
     "mean": 0.02525645428675463,
     "definition": "Entry / ultima quota osservata dello stesso bookmaker nei 20 minuti prima del via − 1. Media per segnalazione, non prova di profitto."
   },
   "fixtureInfo": {
     "kind": "last-successful-snapshot",
-    "capturedAt": "2026-12-18T20:30:44.583Z",
-    "generation": "d3319cf3-6e18-4112-bade-08738ffb9614",
+    "capturedAt": "2026-12-19T19:49:53.141Z",
+    "generation": "7614895c-0653-4249-a6bd-d8daf38b4f63",
     "sources": [
       "The Odds API v4: eventi e quote h2h",
       "Understat: xG storici"
