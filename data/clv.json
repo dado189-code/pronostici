@@ -6490,7 +6490,7 @@
     "entryOdds": 16.5,
     "modelProbability": 0.07124156809021112,
     "modelVersion": "dc-xg-180-audited-1",
-    "status": "pending",
+    "status": "missing",
     "closingOdds": null,
     "closingAt": null,
     "clv": null
