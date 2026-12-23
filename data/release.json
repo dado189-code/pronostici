@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "dataPipelineVersion": 1,
-  "generation": "d6a062d4-402e-44a9-92d1-70139c792265",
-  "generatedAt": "2026-12-22T21:27:29.437Z",
-  "day": "2026-12-22",
+  "generation": "d3e7655b-5f66-4589-abee-d65281a50d4b",
+  "generatedAt": "2026-12-23T21:18:58.687Z",
+  "day": "2026-12-23",
   "zone": "Europe/Rome",
   "version": "dc-xg-180-audited-1",
   "policy": {
@@ -1057,31 +1057,31 @@
       "league": "Serie A",
       "matches": 1613,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-22T21:27:36.886Z"
+      "downloadedAt": "2026-12-23T21:19:06.312Z"
     },
     {
       "league": "Premier League",
       "matches": 1608,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-22T21:27:43.866Z"
+      "downloadedAt": "2026-12-23T21:19:13.403Z"
     },
     {
       "league": "Liga",
       "matches": 1624,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-22T21:27:50.852Z"
+      "downloadedAt": "2026-12-23T21:19:20.499Z"
     },
     {
       "league": "Bundesliga",
       "matches": 1294,
       "lastMatch": "2026-10-31T17:30:00.000Z",
-      "downloadedAt": "2026-12-22T21:27:57.782Z"
+      "downloadedAt": "2026-12-23T21:19:27.500Z"
     },
     {
       "league": "Ligue 1",
       "matches": 1374,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-22T21:28:04.675Z"
+      "downloadedAt": "2026-12-23T21:19:34.539Z"
     }
   ],
   "diagnostics": [
@@ -1244,7 +1244,7 @@
       "fairPnl": 0
     }
   },
-  "pendingOld": 356,
+  "pendingOld": 360,
   "history": [
     {
       "id": "764e6513cb3f348881503df70ccb90e0:1",
