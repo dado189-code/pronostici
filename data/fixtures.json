@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "dataPipelineVersion": 1,
-  "generation": "d3e7655b-5f66-4589-abee-d65281a50d4b",
-  "generatedAt": "2026-12-23T21:18:58.687Z",
-  "day": "2026-12-23",
+  "generation": "164b428a-3f8a-47ab-8b95-b590d4783c3b",
+  "generatedAt": "2026-12-24T21:18:00.232Z",
+  "day": "2026-12-24",
   "zone": "Europe/Rome",
   "version": "dc-xg-180-audited-1",
   "policy": {
@@ -1057,31 +1057,31 @@
       "league": "Serie A",
       "matches": 1613,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-23T21:19:06.312Z"
+      "downloadedAt": "2026-12-24T21:18:08.111Z"
     },
     {
       "league": "Premier League",
       "matches": 1608,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-23T21:19:13.403Z"
+      "downloadedAt": "2026-12-24T21:18:15.407Z"
     },
     {
       "league": "Liga",
       "matches": 1624,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-23T21:19:20.499Z"
+      "downloadedAt": "2026-12-24T21:18:22.723Z"
     },
     {
       "league": "Bundesliga",
       "matches": 1294,
       "lastMatch": "2026-10-31T17:30:00.000Z",
-      "downloadedAt": "2026-12-23T21:19:27.500Z"
+      "downloadedAt": "2026-12-24T21:18:29.983Z"
     },
     {
       "league": "Ligue 1",
       "matches": 1374,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-23T21:19:34.539Z"
+      "downloadedAt": "2026-12-24T21:18:37.200Z"
     }
   ],
   "diagnostics": [
@@ -1244,7 +1244,7 @@
       "fairPnl": 0
     }
   },
-  "pendingOld": 360,
+  "pendingOld": 363,
   "history": [
     {
       "id": "764e6513cb3f348881503df70ccb90e0:1",
@@ -33035,8 +33035,8 @@
   },
   "fixtureInfo": {
     "kind": "last-successful-snapshot",
-    "capturedAt": "2026-12-23T21:18:58.687Z",
-    "generation": "d3e7655b-5f66-4589-abee-d65281a50d4b",
+    "capturedAt": "2026-12-24T21:18:00.232Z",
+    "generation": "164b428a-3f8a-47ab-8b95-b590d4783c3b",
     "sources": [
       "The Odds API v4: eventi e quote h2h",
       "Understat: xG storici"
