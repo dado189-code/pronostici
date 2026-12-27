@@ -1,9 +1,9 @@
 {
   "schema": 2,
   "dataPipelineVersion": 1,
-  "generation": "450b4e70-bf88-47cb-bcc1-46b552abe109",
-  "generatedAt": "2026-12-26T20:07:17.572Z",
-  "day": "2026-12-26",
+  "generation": "a7baf7cc-12de-4386-93f0-d929197811b3",
+  "generatedAt": "2026-12-27T20:39:32.703Z",
+  "day": "2026-12-27",
   "zone": "Europe/Rome",
   "version": "dc-xg-180-audited-1",
   "policy": {
@@ -41,284 +41,164 @@
   },
   "picks": [
     {
-      "id": "9309de3312832381732f0c61d63dbf50:1",
-      "eventId": "9309de3312832381732f0c61d63dbf50",
+      "id": "1d08c42d1c7e9e05aa7999caa59e843d:1",
+      "eventId": "1d08c42d1c7e9e05aa7999caa59e843d",
       "sport": "basketball_nba",
       "league": "NBA",
-      "home": "Atlanta Hawks",
-      "away": "Charlotte Hornets",
-      "kickoff": "2026-12-26T20:40:00.000Z",
+      "home": "Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "kickoff": "2026-12-27T20:40:00.000Z",
       "outcome": "1",
       "model": null,
       "market": {
-        "p": 0.6546394003581761,
-        "n": 8,
-        "odds": 1.49,
+        "p": 0.8958626260469842,
+        "n": 10,
+        "odds": 1.07,
         "book": "Everygame",
-        "age": 0.04488111111111111,
-        "dispersion": 0.018269013766644138,
+        "age": 0.17047305555555556,
+        "dispersion": 0.032352048947825396,
         "prices": [
+          {
+            "key": "sport888",
+            "title": "888sport",
+            "odds": 1.06
+          },
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 1.07
+          },
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "odds": 1.45
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 1.42
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 1.45
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 1.45
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 1.43
+            "odds": 1.07
           },
           {
             "key": "williamhill",
             "title": "William Hill",
-            "odds": 1.44
+            "odds": 1.06
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "odds": 1.49
+            "odds": 1.07
+          },
+          {
+            "key": "coolbet",
+            "title": "Coolbet",
+            "odds": 1.07
+          },
+          {
+            "key": "gtbets",
+            "title": "GTbets",
+            "odds": 1.07
+          },
+          {
+            "key": "leovegas_se",
+            "title": "LeoVegas (SE)",
+            "odds": 1.03
+          },
+          {
+            "key": "nordicbet",
+            "title": "Nordic Bet",
+            "odds": 1.07
           },
           {
             "key": "everygame",
             "title": "Everygame",
-            "odds": 1.49
+            "odds": 1.07
           }
         ]
       },
       "analysis": null,
       "context": null,
       "status": "pending",
-      "generatedAt": "2026-12-26T20:07:17.572Z",
+      "generatedAt": "2026-12-27T20:39:32.703Z",
       "version": "market-only",
       "trainingMax": null,
       "marketQuality": "CONSENSO COERENTE",
       "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 65.5% da 8 bookmaker; quota disponibile 1.49 (Everygame)."
+      "why": "Nessun modello indipendente. Consenso no-vig 89.6% da 10 bookmaker; quota disponibile 1.07 (Everygame)."
     },
     {
-      "id": "9309de3312832381732f0c61d63dbf50:2",
-      "eventId": "9309de3312832381732f0c61d63dbf50",
+      "id": "1d08c42d1c7e9e05aa7999caa59e843d:2",
+      "eventId": "1d08c42d1c7e9e05aa7999caa59e843d",
       "sport": "basketball_nba",
       "league": "NBA",
-      "home": "Atlanta Hawks",
-      "away": "Charlotte Hornets",
-      "kickoff": "2026-12-26T20:40:00.000Z",
+      "home": "Houston Rockets",
+      "away": "Oklahoma City Thunder",
+      "kickoff": "2026-12-27T20:40:00.000Z",
       "outcome": "2",
       "model": null,
       "market": {
-        "p": 0.34536059964182386,
-        "n": 8,
-        "odds": 2.85,
-        "book": "Coolbet",
-        "age": 0.04488111111111111,
-        "dispersion": 0.018269013766644082,
+        "p": 0.10413737395301581,
+        "n": 10,
+        "odds": 11,
+        "book": "LeoVegas (SE)",
+        "age": 0.17047305555555556,
+        "dispersion": 0.0323520489478252,
         "prices": [
+          {
+            "key": "sport888",
+            "title": "888sport",
+            "odds": 9
+          },
+          {
+            "key": "unibet_fr",
+            "title": "Unibet (FR)",
+            "odds": 8.6
+          },
           {
             "key": "codere_it",
             "title": "Codere (IT)",
-            "odds": 2.75
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 2.8
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 2.77
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 2.85
-          },
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 2.65
+            "odds": 8.6
           },
           {
             "key": "williamhill",
             "title": "William Hill",
-            "odds": 2.75
+            "odds": 9.5
           },
           {
             "key": "mybookieag",
             "title": "MyBookie.ag",
-            "odds": 2.71
+            "odds": 9.81
+          },
+          {
+            "key": "coolbet",
+            "title": "Coolbet",
+            "odds": 9.5
+          },
+          {
+            "key": "gtbets",
+            "title": "GTbets",
+            "odds": 9.4
+          },
+          {
+            "key": "leovegas_se",
+            "title": "LeoVegas (SE)",
+            "odds": 11
+          },
+          {
+            "key": "nordicbet",
+            "title": "Nordic Bet",
+            "odds": 8
           },
           {
             "key": "everygame",
             "title": "Everygame",
-            "odds": 2.75
+            "odds": 8.75
           }
         ]
       },
       "analysis": null,
       "context": null,
       "status": "pending",
-      "generatedAt": "2026-12-26T20:07:17.572Z",
+      "generatedAt": "2026-12-27T20:39:32.703Z",
       "version": "market-only",
       "trainingMax": null,
       "marketQuality": "CONSENSO COERENTE",
       "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 34.5% da 8 bookmaker; quota disponibile 2.85 (Coolbet)."
-    },
-    {
-      "id": "6d44f442ccd625d5aa74066003030039:1",
-      "eventId": "6d44f442ccd625d5aa74066003030039",
-      "sport": "basketball_nba",
-      "league": "NBA",
-      "home": "Utah Jazz",
-      "away": "Indiana Pacers",
-      "kickoff": "2026-12-26T22:10:00.000Z",
-      "outcome": "1",
-      "model": null,
-      "market": {
-        "p": 0.4275771834509674,
-        "n": 8,
-        "odds": 2.25,
-        "book": "Everygame",
-        "age": 0.04488111111111111,
-        "dispersion": 0.016177957532861442,
-        "prices": [
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 2.2
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 2.23
-          },
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 2.21
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 2.25
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 2.21
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 2.2
-          },
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 2.24
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 2.25
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "pending",
-      "generatedAt": "2026-12-26T20:07:17.572Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 42.8% da 8 bookmaker; quota disponibile 2.25 (Everygame)."
-    },
-    {
-      "id": "6d44f442ccd625d5aa74066003030039:2",
-      "eventId": "6d44f442ccd625d5aa74066003030039",
-      "sport": "basketball_nba",
-      "league": "NBA",
-      "home": "Utah Jazz",
-      "away": "Indiana Pacers",
-      "kickoff": "2026-12-26T22:10:00.000Z",
-      "outcome": "2",
-      "model": null,
-      "market": {
-        "p": 0.5724228165490327,
-        "n": 8,
-        "odds": 1.7,
-        "book": "Coolbet",
-        "age": 0.04488111111111111,
-        "dispersion": 0.016177957532861553,
-        "prices": [
-          {
-            "key": "winamax_fr",
-            "title": "Winamax (FR)",
-            "odds": 1.6
-          },
-          {
-            "key": "betclic_fr",
-            "title": "Betclic (FR)",
-            "odds": 1.66
-          },
-          {
-            "key": "codere_it",
-            "title": "Codere (IT)",
-            "odds": 1.67
-          },
-          {
-            "key": "tipico_de",
-            "title": "Tipico",
-            "odds": 1.62
-          },
-          {
-            "key": "coolbet",
-            "title": "Coolbet",
-            "odds": 1.7
-          },
-          {
-            "key": "williamhill",
-            "title": "William Hill",
-            "odds": 1.67
-          },
-          {
-            "key": "mybookieag",
-            "title": "MyBookie.ag",
-            "odds": 1.68
-          },
-          {
-            "key": "everygame",
-            "title": "Everygame",
-            "odds": 1.69
-          }
-        ]
-      },
-      "analysis": null,
-      "context": null,
-      "status": "pending",
-      "generatedAt": "2026-12-26T20:07:17.572Z",
-      "version": "market-only",
-      "trainingMax": null,
-      "marketQuality": "CONSENSO COERENTE",
-      "movement": null,
-      "why": "Nessun modello indipendente. Consenso no-vig 57.2% da 8 bookmaker; quota disponibile 1.70 (Coolbet)."
+      "why": "Nessun modello indipendente. Consenso no-vig 10.4% da 10 bookmaker; quota disponibile 11.00 (LeoVegas (SE))."
     }
   ],
   "quantInputs": {},
@@ -1338,31 +1218,31 @@
       "league": "Serie A",
       "matches": 1613,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-26T20:07:25.049Z"
+      "downloadedAt": "2026-12-27T20:39:40.115Z"
     },
     {
       "league": "Premier League",
       "matches": 1608,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-26T20:07:32.057Z"
+      "downloadedAt": "2026-12-27T20:39:47.040Z"
     },
     {
       "league": "Liga",
       "matches": 1624,
       "lastMatch": "2026-10-31T20:00:00.000Z",
-      "downloadedAt": "2026-12-26T20:07:39.149Z"
+      "downloadedAt": "2026-12-27T20:39:53.987Z"
     },
     {
       "league": "Bundesliga",
       "matches": 1294,
       "lastMatch": "2026-10-31T17:30:00.000Z",
-      "downloadedAt": "2026-12-26T20:07:46.084Z"
+      "downloadedAt": "2026-12-27T20:40:00.865Z"
     },
     {
       "league": "Ligue 1",
       "matches": 1374,
       "lastMatch": "2026-10-31T19:45:00.000Z",
-      "downloadedAt": "2026-12-26T20:07:53.044Z"
+      "downloadedAt": "2026-12-27T20:40:07.704Z"
     }
   ],
   "diagnostics": [
@@ -33315,8 +33195,8 @@
   },
   "fixtureInfo": {
     "kind": "last-successful-snapshot",
-    "capturedAt": "2026-12-26T20:07:17.572Z",
-    "generation": "450b4e70-bf88-47cb-bcc1-46b552abe109",
+    "capturedAt": "2026-12-27T20:39:32.703Z",
+    "generation": "a7baf7cc-12de-4386-93f0-d929197811b3",
     "sources": [
       "The Odds API v4: eventi e quote h2h",
       "Understat: xG storici"
